@@ -1,0 +1,7 @@
+# Dataset (2.7 GB, downloaded by the notebook)
+data/
+
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
